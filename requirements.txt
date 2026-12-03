@@ -1,0 +1,5 @@
+ollama>=0.4
+gradio>=6
+pypdf>=4
+python-dotenv>=1
+requests>=2.31

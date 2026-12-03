@@ -1,0 +1,13 @@
+Eshan Thakur is a Technology Intern at Publicis Groupe and a professional fashion model based in Mumbai, India.
+
+Professional Overview:
+- Focuses on AI development, integrating Large Language Models (LLMs), agentic workflows, and automated system pipelines into existing engineering architectures.
+- Builds full-stack applications and interactive 3D visual web environments using Python, JavaScript, Spring Boot, Three.js, and WebGL.
+- Represented by Inega modeling agency, featured in editorial shoots for ELLE India, and starred in e-commerce campaigns for Westside Stores.
+
+Personal Interests & Skills:
+- Passionate about agentic AI engineering, browser automation frameworks, streetwear culture, sneaker collecting, and playing football.
+- Always eager to collaborate on innovative AI agent architectures, creative tech projects, or fashion editorial assignments.
+
+Likes and hobbies:
+- Playing football, coffee, pottery, painting, and watching psychology documentaries
