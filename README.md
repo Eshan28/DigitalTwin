@@ -18,15 +18,15 @@ Built as a step-by-step Jupyter notebook: every step is a small cell you can run
 
 ```mermaid
 flowchart LR
-    V[Visitor] -->|question| UI[Gradio chat UI<br/>127.0.0.1 only]
-    UI --> C[chat()]
-    C --> P[System prompt<br/>summary + LinkedIn + extra facts<br/>contact details redacted]
-    P --> M[Local Ollama model]
-    M -->|plain answer| C
-    M -->|tool call| T{Tools}
-    T -->|valid email| N1[Pushover: new lead]
-    T -->|unanswered question| N2[Pushover: question log]
-    C -->|plain-text reply| UI
+    V["Visitor"] -->|"question"| UI["Gradio chat UI (127.0.0.1 only)"]
+    UI --> C["chat()"]
+    C --> P["System prompt: summary, LinkedIn and extra facts, contact details redacted"]
+    P --> M["Local Ollama model"]
+    M -->|"plain answer"| C
+    M -->|"tool call"| T{"Tools"}
+    T -->|"valid email"| N1["Pushover: new lead"]
+    T -->|"unanswered question"| N2["Pushover: question log"]
+    C -->|"plain-text reply"| UI
 ```
 
 The model is given two tools, `record_user_details` and `record_unknown_question`. Tool arguments are validated, unexpected fields are dropped, and notifications are rate-limited.
@@ -64,7 +64,7 @@ DigitalTwin/
 2. **Clone the repository and enter the folder**
 
    ```bash
-   git clone https://github.com/<your-username>/DigitalTwin.git
+   git clone https://github.com/Eshan28/DigitalTwin.git
    cd DigitalTwin
    ```
 
@@ -154,7 +154,7 @@ Post-graduate diploma: PG-DAC, C-DAC (Aug 2025 - Feb 2026).
 
 ## Acknowledgements
 
-Started as the first project of an agentic AI engineering course. The architecture, tool-calling pattern and Pushover integration follow that course's approach, adapted for a fully local Ollama setup.
+Started as the first project of an agentic AI engineering course on Udemy, then adapted to run fully on a local Ollama model.
 
 ## License
 
